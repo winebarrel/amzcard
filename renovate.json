@@ -1,7 +1,16 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended", ":disableDependencyDashboard", "group:allNonMajor"],
+  "automerge": true,
   "vulnerabilityAlerts": {
     "enabled": true
-  }
+  },
+  "packageRules": [
+    {
+      "description": "wrangler requires a matching major of @cloudflare/workers-types as a peer dependency",
+      "matchPackageNames": ["wrangler", "@cloudflare/workers-types"],
+      "groupName": "cloudflare",
+      "separateMajorMinor": false
+    }
+  ]
 }
