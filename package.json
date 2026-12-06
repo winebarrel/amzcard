@@ -11,10 +11,10 @@
     "format": "biome check --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.2",
+    "@biomejs/biome": "2.6.10",
     "@cloudflare/puppeteer": "^2.0.0",
-    "@cloudflare/workers-types": "^4.20250515.0",
+    "@cloudflare/workers-types": "^5.20261203.1",
     "typescript": "^7.0.0",
-    "wrangler": "^4.95.0"
+    "wrangler": "^4.171.0"
   }
 }
