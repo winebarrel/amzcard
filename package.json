@@ -11,7 +11,7 @@
     "format": "biome check --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@cloudflare/puppeteer": "^2.0.0",
     "@cloudflare/workers-types": "^5.20261203.1",
     "typescript": "^7.0.0",
